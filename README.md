@@ -463,10 +463,10 @@
 
 <!-- THANKS-->
 
-
+<!--
 <p align="center">  
-<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://media.giphy.com/media/hXMGQqJFlIQMOjpsKC/giphy.gif" title="☕ This will motivate me to continue on creating more open source codes "/></a>
-</p>
+<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://community-assets.home-assistant.io/original/3X/4/c/4c18e4c87392bed415899b8ae70efa36f8d07958.png" title="☕ This will motivate me to continue on creating more open source codes "/></a>
+</p>-->
 <p ><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Back+to+Top&color=0b6ab3&style=flat&logo=java" alt="Back to Top" align="right" /></a></p>
 <p ><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Back+to+Top&color=0b6ab3&style=flat&logo=java" alt="Back to Top" align="left" /></a></p>
 
